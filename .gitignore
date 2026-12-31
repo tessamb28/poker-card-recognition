@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Datasets
+*.npz
+imagenes/
+Motifs_train/
+Motifs_test/
+
+# Trained models
+*.h5
+*.keras
+*.xml
+
+# Academic material
+ENTREGA_VCO/
+*.zip
+*.docx
+*.pdf
+clases_cartas.py
+etiquetar_cartas_OK.py
+
+# IDE
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
