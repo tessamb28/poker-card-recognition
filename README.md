@@ -7,6 +7,12 @@ Developed as part of the Computer Vision course of the Bachelor's
 Degree in Industrial Informatics and Robotics Engineering at the
 Universitat Politecnica de Valencia (UPV).
 
+## Project Demo
+
+![Poker card recognition demo](assets/demo.png)
+
+> **Portfolio repository:** This repository showcases the technical implementation and experimental results of an academic computer vision project. The original course dataset, supporting teaching files and trained model weights are not included. Therefore, the repository is not a standalone executable distribution.
+
 ## Overview
 
 The system detects poker cards in images, identifies their individual
@@ -61,7 +67,7 @@ the number of samples available for the convolutional networks.
 | kNN | 85.94% | 65.05% | 0.8373 |
 | SVM | 87.53% | 68.93% | 0.8559 |
 | Custom CNN | 88.90% | 70.87% | 0.8715 |
-| VGG16 | 93.23% | 92.23% | 0.9223 |
+| **VGG16** | **93.23%** | **92.23%** | **0.9223** |
 
 VGG16 achieved the best experimental results, correctly identifying
 95 out of 103 complete test cards.
@@ -113,8 +119,4 @@ Industrial Informatics and Robotics Engineering - UPV
 
 Developed using concepts and supporting materials from the
 Computer Vision course at UPV.
-
-## Demo
-
-![Poker card recognition demo](assets/demo.png)
 
